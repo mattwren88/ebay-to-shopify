@@ -1,0 +1,17 @@
+{
+  "name": "ebay-to-shopify",
+  "version": "1.0.0",
+  "description": "Fetch eBay listing images and generate Shopify-compatible import CSV",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node src/index.js --test"
+  },
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "csv-stringify": "^6.5.2",
+    "dotenv": "^16.4.7",
+    "p-limit": "^6.2.0"
+  }
+}
